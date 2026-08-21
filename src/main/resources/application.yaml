@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: UstaTop
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres?currentSchema=ustatop
+    username: postgres
+    password: 12345
+  jpa:
+    hibernate:
+      ddl-auto: update
